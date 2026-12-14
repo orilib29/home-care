@@ -115,8 +115,8 @@ SC.food = {
   <circle cx="114" cy="104" r="12" fill="#7fc97f"/><circle cx="124" cy="118" r="10" fill="#5ea85e"/>
   <ellipse cx="100" cy="140" rx="18" ry="9" fill="#f5c542"/>
   <path d="M170 60 L190 60 L186 120 L174 120 Z" fill="#6aa8e8" opacity=".7"/>
-  ${lbl(100, 36, 'חלבון בכל ארוחה + שתייה', 'lbo')}`,
-  css: LB_CSS
+  <g class="t">${lbl(100, 36, 'חלבון בכל ארוחה + שתייה', 'lbo')}</g>`,
+  css: LB_CSS + `.sc-food[data-st=B] .t{display:none}`
 };
 
 /* ---------- mouth rinse ---------- */
